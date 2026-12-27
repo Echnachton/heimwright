@@ -1,0 +1,14 @@
+all:
+  children:
+    web:
+      hosts:
+        web-01:
+          ansible_host: 10.0.0.1
+          ansible_user: deploy
+          ansible_port: 2222
+        web-02: {}
+    db:
+      hosts:
+        db-01: {}
+    empty:
+      hosts: {}

@@ -1,0 +1,24 @@
+- name: 'yes: # tricky'
+  hosts: web
+  become: true
+  vars:
+    greeting: !unsafe "{{ lookup('pipe', 'id') }} \""
+    app_password: '{{ vault_app_password }}'
+    count: 3
+    loud: false
+  tasks:
+    # keep this comment
+    - name: Show it
+      ansible.builtin.debug:
+        msg: "{{ greeting }} {{ app_password }} {{ count }} {{ loud }}"
+    - name: 'Raw: "quoted"'
+      vars:
+        greeting: |-
+          on
+          hosts: all
+        count: 7
+      block:
+        # keep this comment
+        - name: Show it
+          ansible.builtin.debug:
+            msg: "{{ greeting }} {{ app_password }} {{ count }} {{ loud }}"
