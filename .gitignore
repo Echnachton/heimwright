@@ -1,0 +1,10 @@
+/bin/
+/data/
+/.venv/
+node_modules/
+**/dist/*
+!web/dist/.gitkeep
+!desktop/frontend/dist/.gitkeep
+*.log
+# Your own public key, for the test machine
+/dev/testhost/authorized_keys
