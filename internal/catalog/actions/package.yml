@@ -1,0 +1,15 @@
+id: package
+label: Install a package
+description: Add, update or remove software
+category: Packages
+module: ansible.builtin.apt
+fields:
+  - key: name
+    label: Which package?
+    hint: nginx
+  - key: state
+    label: What should happen?
+    choices:
+      - {value: present, label: Install}
+      - {value: latest, label: Keep up to date}
+      - {value: absent, label: Remove}

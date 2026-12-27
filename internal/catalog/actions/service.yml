@@ -1,0 +1,20 @@
+id: service
+label: Manage a service
+description: Start, stop or restart
+category: Services and network
+module: ansible.builtin.systemd_service
+fields:
+  - key: name
+    label: Service name
+    hint: nginx
+  - key: state
+    label: What should it do?
+    choices:
+      - {value: started, label: Run}
+      - {value: restarted, label: Restart}
+      - {value: stopped, label: Stop}
+  - key: enabled
+    label: Start after reboot?
+    choices:
+      - {value: true, label: "Yes"}
+      - {value: false, label: "No"}

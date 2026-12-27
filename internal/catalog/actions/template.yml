@@ -1,0 +1,13 @@
+id: template
+label: Fill in a template
+description: Write a config file with your values
+category: Files and code
+module: ansible.builtin.template
+fields:
+  - key: src
+    label: Template file
+    hint: site.conf.j2
+    file: templates
+  - key: dest
+    label: Where to put it
+    hint: /etc/nginx/conf.d/site.conf

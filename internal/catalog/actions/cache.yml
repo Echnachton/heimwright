@@ -1,0 +1,7 @@
+id: cache
+label: Refresh package list
+description: Check what versions are available
+category: Packages
+module: ansible.builtin.apt
+fixed:
+  update_cache: true
