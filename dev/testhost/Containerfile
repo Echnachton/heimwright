@@ -1,0 +1,8 @@
+# A disposable machine to run playbooks against. Development only.
+FROM docker.io/library/debian:13
+RUN apt-get update && apt-get install -y --no-install-recommends systemd systemd-sysv openssh-server python3 sudo \
+ && useradd -m -s /bin/bash deploy && echo 'deploy:sudo-pw' | chpasswd && usermod -aG sudo deploy \
+ && rm -f /etc/ssh/ssh_host_* && ssh-keygen -A
+COPY --chown=deploy:deploy authorized_keys /home/deploy/.ssh/authorized_keys
+RUN chmod 700 /home/deploy/.ssh && chmod 600 /home/deploy/.ssh/authorized_keys
+CMD ["/sbin/init"]
