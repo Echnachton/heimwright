@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"heimwright/internal/bundle"
-	"heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/playbook"
 )
 
 func ansible(t *testing.T) string {

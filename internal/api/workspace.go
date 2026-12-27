@@ -8,9 +8,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"heimwright/internal/bundle"
-	"heimwright/internal/playbook"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 // member is a caller who has been checked against the workspace in the URL.

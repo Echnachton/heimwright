@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/bundle"
 )
 
 // FileChange is how one file differs from the version last approved.

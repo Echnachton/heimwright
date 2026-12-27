@@ -17,10 +17,10 @@ import (
 
 	"golang.org/x/oauth2"
 
-	"heimwright/internal/api"
-	"heimwright/internal/auth"
-	"heimwright/internal/bundle"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/api"
+	"github.com/Echnachton/heimwright/internal/auth"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 // ErrSignedOut means the server no longer accepts our token.

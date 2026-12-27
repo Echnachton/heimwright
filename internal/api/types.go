@@ -1,8 +1,8 @@
 package api
 
 import (
-	"heimwright/internal/catalog"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 // Session is what the apps need to know after signing in.

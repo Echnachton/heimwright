@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/catalog"
 )
 
 var update = flag.Bool("update", false, "rewrite golden files")

@@ -11,10 +11,10 @@ import (
 
 	"github.com/zalando/go-keyring"
 
-	"heimwright/internal/api"
-	"heimwright/internal/bundle"
-	"heimwright/internal/runner"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/api"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/runner"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 // fakeServer hands out one bundle and collects summaries.

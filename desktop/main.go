@@ -12,7 +12,7 @@ import (
 
 	"github.com/wailsapp/wails/v3/pkg/application"
 
-	"heimwright/internal/desktop"
+	"github.com/Echnachton/heimwright/internal/desktop"
 )
 
 //go:embed all:frontend/dist

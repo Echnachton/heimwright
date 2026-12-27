@@ -1,4 +1,4 @@
-module heimwright
+module github.com/Echnachton/heimwright
 
 go 1.27.5
 

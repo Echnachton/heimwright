@@ -11,7 +11,7 @@ import (
 
 	"go.yaml.in/yaml/v3"
 
-	"heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/catalog"
 )
 
 // Workspace is everything a playbook can refer to.

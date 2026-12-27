@@ -18,7 +18,7 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/playbook"
 )
 
 //go:embed schema.sql

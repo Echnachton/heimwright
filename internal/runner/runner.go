@@ -19,8 +19,8 @@ import (
 	"syscall"
 	"time"
 
-	"heimwright/internal/bundle"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 //go:embed callback/heimwright.py

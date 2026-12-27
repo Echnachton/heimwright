@@ -9,10 +9,10 @@ import (
 	"net/http"
 	"strings"
 
-	"heimwright/internal/auth"
-	"heimwright/internal/catalog"
-	"heimwright/internal/playbook"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/auth"
+	"github.com/Echnachton/heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 const maxBody = 1 << 20

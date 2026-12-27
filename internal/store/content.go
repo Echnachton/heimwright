@@ -13,7 +13,7 @@ import (
 
 	"go.yaml.in/yaml/v3"
 
-	"heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/playbook"
 )
 
 var (

@@ -7,7 +7,7 @@ export type { Progress };
 
 const call = async <T>(method: string, ...args: unknown[]): Promise<T> => {
   try {
-    return await Call.ByName(`heimwright/internal/desktop.App.${method}`, ...args) as T;
+    return await Call.ByName(`github.com/Echnachton/heimwright/internal/desktop.App.${method}`, ...args) as T;
   } catch (e) {
     const text = e instanceof Error ? e.message : String(e);
     throw new Error(text.charAt(0).toUpperCase() + text.slice(1));

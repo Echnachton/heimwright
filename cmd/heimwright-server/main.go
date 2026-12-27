@@ -13,11 +13,11 @@ import (
 	"syscall"
 	"time"
 
-	"heimwright/internal/api"
-	"heimwright/internal/auth"
-	"heimwright/internal/catalog"
-	"heimwright/internal/store"
-	"heimwright/web"
+	"github.com/Echnachton/heimwright/internal/api"
+	"github.com/Echnachton/heimwright/internal/auth"
+	"github.com/Echnachton/heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/store"
+	"github.com/Echnachton/heimwright/web"
 )
 
 func main() {

@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"heimwright/internal/bundle"
-	"heimwright/internal/catalog"
-	"heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/playbook"
 )
 
 // TestStarterOverSSH runs the web server starter against the machine from

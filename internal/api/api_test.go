@@ -17,11 +17,11 @@ import (
 
 	"github.com/coreos/go-oidc/v3/oidc/oidctest"
 
-	"heimwright/internal/auth"
-	"heimwright/internal/bundle"
-	"heimwright/internal/catalog"
-	"heimwright/internal/playbook"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/auth"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/catalog"
+	"github.com/Echnachton/heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 // provider is a fake OIDC provider that signs in whoever `subject` names.

@@ -23,10 +23,10 @@ import (
 	"github.com/zalando/go-keyring"
 	"go.yaml.in/yaml/v3"
 
-	"heimwright/internal/bundle"
-	"heimwright/internal/playbook"
-	"heimwright/internal/runner"
-	"heimwright/internal/store"
+	"github.com/Echnachton/heimwright/internal/bundle"
+	"github.com/Echnachton/heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/runner"
+	"github.com/Echnachton/heimwright/internal/store"
 )
 
 const keyringService = "heimwright"

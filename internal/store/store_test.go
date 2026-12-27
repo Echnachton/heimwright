@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"heimwright/internal/playbook"
+	"github.com/Echnachton/heimwright/internal/playbook"
 )
 
 func open(t *testing.T) *Store {
