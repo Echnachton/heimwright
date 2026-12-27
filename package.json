@@ -1,0 +1,9 @@
+{
+  "name": "heimwright",
+  "private": true,
+  "workspaces": ["web", "packages/ui", "desktop/frontend"],
+  "scripts": {
+    "build": "npm run build -w web",
+    "check": "npm run check -w web"
+  }
+}

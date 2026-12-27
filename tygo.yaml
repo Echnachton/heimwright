@@ -1,0 +1,30 @@
+packages:
+  - path: heimwright/internal/catalog
+    output_path: packages/ui/src/types/catalog.ts
+    include_files: [catalog.go]
+  - path: heimwright/internal/playbook
+    output_path: packages/ui/src/types/playbook.ts
+    include_files: [types.go, compile.go]
+  - path: heimwright/internal/store
+    output_path: packages/ui/src/types/store.ts
+    include_files: [store.go, content.go]
+    type_mappings: {time.Time: "string", playbook.Block: Block, playbook.Playbook: Playbook, playbook.Inventory: Inventory}
+    frontmatter: |
+      import type { Block, Inventory, Playbook } from "./playbook";
+  - path: heimwright/internal/api
+    output_path: packages/ui/src/types/api.ts
+    include_files: [types.go]
+    type_mappings: {store.User: User, store.Workspace: Workspace, catalog.Action: Action}
+    frontmatter: |
+      import type { Action } from "./catalog";
+      import type { User, Workspace } from "./store";
+  - path: heimwright/internal/desktop
+    output_path: packages/ui/src/types/desktop.ts
+    include_files: [desktop.go, diff.go]
+    type_mappings: {store.User: User, store.Workspace: Workspace, store.HostResult: HostResult}
+    frontmatter: |
+      import type { HostResult, User, Workspace } from "./store";
+  - path: heimwright/internal/runner
+    output_path: packages/ui/src/types/runner.ts
+    include_files: [runner.go]
+    type_mappings: {bundle.Bundle: unknown}
