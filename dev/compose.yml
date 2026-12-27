@@ -1,0 +1,7 @@
+# Development only. The passwords and secrets here are public.
+services:
+  dex:
+    image: ghcr.io/dexidp/dex:v2.44.0
+    command: ["dex", "serve", "/etc/dex/config.yml"]
+    ports: ["127.0.0.1:5556:5556"]
+    volumes: ["./dex.yml:/etc/dex/config.yml:ro,z"]
